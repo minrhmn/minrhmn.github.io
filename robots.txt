@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://minrhmn.github.io/sitemap.xml
